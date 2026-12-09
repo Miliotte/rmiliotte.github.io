@@ -1,26 +1,28 @@
-## 🚀Ricardo Miliotte || Portifolio 
+# 🚀 Ricardo Miliotte | Portfólio
 
-## 🔖 Sobre
-profolio project by programmer
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Link to access
-  https://miliotte.github.io/rmiliotte.github.io/
+Site de portfólio pessoal, publicado com **GitHub Pages**.
 
+🔗 **Acesse:** https://miliotte.github.io/rmiliotte.github.io/
 
-## 🚀 Tecnologias utilizadas
+## 📂 Estrutura
 
-O projeto foi desenvolvido utilizando as seguintes tecnologias
-
-- [html](https://www.javascript.com/)
-
-
-## 🗂 Como baixar e iniciar o projeto
-
-```bash
-
-    # Clonar o repositório
-    $ git clone https://github.com/miliotte/ecoleta
-
+```text
+├── index.html          # página principal
+├── project/corona/     # página de prevenção ao coronavírus
+├── css/                # estilos (inclui Font Awesome)
+└── js/                 # scripts
 ```
 
-Desenvolvido por: [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte-cruz-a430a0166/)
+## ▶️ Como executar localmente
+
+```bash
+git clone https://github.com/Miliotte/rmiliotte.github.io.git
+```
+
+Abra o `index.html` no navegador.
+
+---
+
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
